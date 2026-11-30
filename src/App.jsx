@@ -410,7 +410,7 @@ export default function App() {
                           : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
                       }`}
                     >
-                      {item.label} L ({item.ccm})
+                      {item.label} L ({item.ccm} ccm)
                     </button>
                   ))}
                 </div>
