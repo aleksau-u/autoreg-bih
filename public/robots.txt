@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://autoreg-bih.vercel.app/sitemap.xml
